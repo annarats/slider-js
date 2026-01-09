@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slider Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="slider-container">
+
+        <div class="slider-wrapper">
+            <div class="slider-inner">
+                <div class="slide"><img src="img/berries.png" alt="Slide 1"></div>
+                <div class="slide"><img src="img/berry.png" alt="Slide 2"></div>
+                <div class="slide"><img src="img/cake.png" alt="Slide 3"></div>
+            </div>
+        </div>
+
+        <button class="slider-prev">&#10094;</button>
+        <button class="slider-next">&#10095;</button>
+    </div>
+    <script type="module">
+        import { createSlider } from '../src/slider.js';
+
+        createSlider({
+            trackSelector: '.slider-inner',
+            slideSelector: '.slide',
+            prevSelector: '.slider-prev',
+            nextSelector: '.slider-next'
+        });
+    </script>
+</body>
+</html>
